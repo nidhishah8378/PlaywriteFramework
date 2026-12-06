@@ -1,0 +1,98 @@
+/html/body/div[4]/div/div/div[3]/form/input[1] *search absolute
+
+//input[@id='small-searchterms'] *search relative
+
+/html/body/div[4]/div/div[4]/div[2]/div[1]/div[2]/div[1]/div[1]/input *Sign up for our newsletter:
+
+//input[@name='NewsletterEmail'] *Sign up for our newsletter:
+
+ 
+
+//input[@id='pollanswers-1'] *Excellent
+
+//a[@href='/news'] *news
+
+((//ul[@class='list'])[1]/li)[7] *news
+
+//a[@class='nivo-imageLink'][@href='https://academy.tricentis.com']
+
+//tagname[contains(@attribute,’value’)]
+
+//a[contains(@href,'corporate-home')]
+
+//a[@aria-label='About Us']
+
+//a[@title='Cart']/span
+
+(//div[@class='fWi7J_'])[6]//img[@alt='Image']
+
+
+
+
+Absolute CSS
+
+Eg
+
+body > div.master-wrapper-page > div.master-wrapper-content>div.header-menu
+
+Relative CSS
+
+div.header-menu
+
+Page.locator(“CSS/Xpath) // method
+
+CSS selectors pattern which is commonly used
+
+.classname or tagname.classname
+
+Eg
+
+.header-menu or div.header-menu
+
+#id or tagname#id
+
+Eg
+
+#pollanswers-1or input#pollanswers-1
+
+[attribute=value] or tagname[attribute=value]
+
+Eg
+
+[type=radio] or input[type=radio]
+
+ 
+
+.header-logo>a>img
+
+[alt='Tricentis Demo Web Shop']
+
+#small-searchterms
+
+[name='q']
+
+.ui-autocomplete-input
+
+.ui-autocomplete-input[id='small-searchterms']
+
+.ui-autocomplete-input#small-searchterms
+
+.ui-autocomplete-input[name='q']
+
+[src*='DefaultClean']
+
+[src^='/Themes']
+
+[src$='/logo.png']
+
+body > div.master-wrapper-page > div.footer >div.footer-menu-wrapper >div.information>ul>li>a[href*='sitemap']
+
+a[href*='about']
+
+ 
+
+About Us
+
+
+
+
